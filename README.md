@@ -82,5 +82,5 @@ This is a prototype, and these are the honest edges:
 - AI-generated exercises matched to the learner's goal
 ## About
  
-Built by **Kirtan Patel**. The first version was prototyped with Emergent AI; I then added the browser-only showcase mode and the GitHub Pages deployment.
+Built by **Kirtan Patel**. The first version was prototyped with Emergent AI.
  
